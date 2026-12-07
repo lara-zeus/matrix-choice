@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-matrix-choice.webp?v=1" /></a>
+<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-matrix-choice.webp?v=2" /></a>
 </p>
 
 "Choice. The problem is choice.”
