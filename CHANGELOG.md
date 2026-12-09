@@ -2,6 +2,14 @@
 
 All notable changes to `Matrix Choice` will be documented in this file
 
+## 5.1.1 - 2026-12-09
+
+### What's Changed
+
+* Bump stefanzweifel/changelog-updater-action from 1.12.0 to 1.13.3 by @dependabot[bot] in https://github.com/lara-zeus/matrix-choice/pull/53
+
+**Full Changelog**: https://github.com/lara-zeus/matrix-choice/compare/5.1.0...5.1.1
+
 ## 5.0.1 - 2026-06-05
 
 ### What's Changed
@@ -71,6 +79,7 @@ MatrixAlias::make('options')
         'companies'=>'Companies',
         'clients'=>'Clients',
     ]),
+
 
 
 
